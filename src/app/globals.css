@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* ── Creative AI Works: Black / Gunmetal / Maroon theme ── */
+:root {
+  --background: #0a0a0a;
+  --foreground: #f5f5f5;
+
+  --card: #141414;
+  --card-foreground: #f5f5f5;
+
+  --popover: #0a0a0a;
+  --popover-foreground: #f5f5f5;
+
+  --primary: #800000;
+  --primary-foreground: #f5f5f5;
+
+  --secondary: #2d3436;
+  --secondary-foreground: #f5f5f5;
+
+  --muted: #2d3436;
+  --muted-foreground: #9ca3af;
+
+  --accent: #2d3436;
+  --accent-foreground: #f5f5f5;
+
+  --destructive: #7f1d1d;
+  --destructive-foreground: #f5f5f5;
+
+  --border: #3d4446;
+  --input: #2d3436;
+  --ring: #800000;
+  --radius: 0.5rem;
+
+  --gunmetal: #2d3436;
+  --gunmetal-light: #3d4446;
+  --maroon: #800000;
+  --maroon-hover: #a00000;
+
+  /* Large-screen layout (like nvidia.com): one content column up to 1760px with gutters that grow with the screen.
+     Everything is unchanged up to 1280px wide, then grows smoothly to 1.4x at 1792px. */
+  --gutter: clamp(20px, 6.25vw, 120px);
+  --page-max: calc(1760px + 2 * var(--gutter));   /* 1760px of content plus the gutters */
+}
+
+/* rem-based sizes (Tailwind spacing and text on every page) grow with wide screens the same way. */
+html {
+  font-size: clamp(16px, 1.25vw, 22.4px);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  border-color: var(--border);
+}
