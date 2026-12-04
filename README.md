@@ -2,7 +2,7 @@
 
 > **What:** the CreAIve Labs company website, with scroll-linked motion built from scratch.
 > **Why:** to explain an AI platform to non-technical business owners in one scroll.
-> **Live:** [creaivelabs.com](https://creaivelabs.com) · **Design:** [platform system design](https://github.com/VarunReddyN/varunreddyn/blob/main/docs/creaivelabs.md)
+> **Live:** [creaivelabs.com](https://creaivelabs.com) · **Design:** [platform system design](https://github.com/varunnemilidinne/varunnemilidinne/blob/main/docs/creaivelabs.md)
 
 
 **Live:** [creaivelabs.com](https://creaivelabs.com)
