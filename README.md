@@ -1,5 +1,10 @@
 # creAIve Labs — Company Website
 
+> **What:** the CreAIve Labs company website, with scroll-linked motion built from scratch.
+> **Why:** to explain an AI platform to non-technical business owners in one scroll.
+> **Live:** [creaivelabs.com](https://creaivelabs.com) · **Design:** [platform system design](https://github.com/VarunReddyN/varunreddyn/blob/main/docs/creaivelabs.md)
+
+
 **Live:** [creaivelabs.com](https://creaivelabs.com)
 
 Company marketing site for creAIve Labs, built with Next.js 16 App Router, React 19, TypeScript, and Tailwind CSS 4. Deployed on Vercel.
